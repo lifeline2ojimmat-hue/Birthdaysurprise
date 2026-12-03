@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#f3cdea">
   <meta name="robots" content="noindex, nofollow">
-  <title>A Secret For Atika ♡</title>
+  <title>A Secret gift For Atika ♡</title>
   <!-- link preview (WhatsApp, Instagram, etc.). Replace YOUR-SITE.vercel.app with your real link, in the 3 lines below -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="A secret for you 🔐💗">
+  <meta property="og:title" content="A secret gift for you 🔐💗">
   <meta property="og:description" content="Someone made a little surprise just for you. Tap to unlock it.">
   <meta property="og:image" content="https://YOUR-SITE.vercel.app/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -26,6 +26,19 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .cute-edits-section{padding:clamp(36px,6vw,72px) 5%;text-align:center}
+    .cute-edits-section h2{margin:.35em 0}
+    .cute-edits-grid{width:min(100%,1050px);margin:26px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .cute-edit-card{min-width:0;padding:10px;border:1px solid rgba(216,107,155,.28);border-radius:20px;background:rgba(255,255,255,.78);box-shadow:0 9px 24px rgba(145,82,120,.10)}
+    .cute-edit-frame{aspect-ratio:9/16;overflow:hidden;border-radius:14px;background:#211827}
+    .cute-edit-frame video{width:100%;height:100%;display:block;object-fit:contain}
+    .cute-edit-card p{margin:10px 3px 2px;font-weight:700;color:var(--ink,#70445f)}
+    @media(min-width:760px){.cute-edits-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:420px){.cute-edits-grid{gap:11px}.cute-edit-card{padding:7px;border-radius:15px}}
+  </style>
+
 </head>
 <body class="locked">
 
@@ -57,7 +70,7 @@
       <img class="stk k-spidey"  src="assets/stickers/spiderman-bouquet.webp"  alt="">
     </div>
 
-    <h1 class="lock-title">A Secret For You<small>Atika ♡</small></h1>
+    <h1 class="lock-title">A Secret Gift For You<small>Atika <3 ♡</small></h1>
 
     <div class="lock-stage" id="lockStage">
       <button class="lock-btn" id="lockBtn" type="button" aria-label="Tap the lock to open it">
@@ -100,6 +113,7 @@
 
   <!-- ============ THE BIRTHDAY SURPRISE ============ -->
   <div id="site" class="site-wrap" hidden>
+    <div class="ambient-particles" id="ambientParticles" aria-hidden="true"></div>
     <div class="background-hearts" id="hearts"></div>
     <div class="bg-sparkles" aria-hidden="true">
       <span class="sp sp1">✦</span><span class="sp sp2">✧</span><span class="sp sp3">✦</span><span class="sp sp4">✧</span>
@@ -119,7 +133,7 @@
 
         <div class="eyebrow">✧ MADE WITH LOVE, JUST FOR YOU ✧</div>
 
-        <h1>Happy Birthday,<br><span>Dear Atika!</span></h1>
+        <h1>Happy Birthday,<br><span>Dear Atikaa!</span></h1>
 
         <p class="intro">
           Today is all about you. I have something special
@@ -138,7 +152,7 @@
           Open Your Little Surprise ✨
         </button>
 
-        <p class="tiny-text">A little surprise from Jimmat ♡</p>
+        <p class="tiny-text">A little surprise from Jimm4t ♡</p>
         <div class="hero-emoji-row" aria-label="Flowers, hearts and sparkle">🌷 💗 🦋 ✨ 🌸</div>
       </section>
 
@@ -154,7 +168,7 @@
 
           <h3>To Someone Who Became Special</h3>
 
-          <p>Happy Birthday, Atika! ❤️</p>
+          <p>Happiestttttttttt Birthdayyyyyyy, Atikaaaaaaaaaaaaaa! ❤️</p>
 
           <p>
             I don't know how to put all my feelings into words,
@@ -191,7 +205,7 @@
 
           <p class="signature">
             With a little extra love,<br>
-            <strong>Jimmat ♡</strong>
+            <strong>Jimm4t ♡</strong>
           </p>
         </article>
 
@@ -221,7 +235,7 @@
 
         <div id="giftMessage" class="gift-message hidden">
           <div class="big-heart">💗</div>
-          <h2>Happy Birthday, Atika!</h2>
+          <h2>Happyyyyy Birthdayyyyyyy, Atika!</h2>
           <p>
             May every new day bring you more happiness,
             beautiful opportunities and reasons to smile.
@@ -242,7 +256,7 @@
 
         <div class="cake">
           <div class="candle">
-            <div class="flame" id="flame"></div>
+            <div class="flame" id="flame"></div><div class="candle-smoke" id="candleSmoke" aria-hidden="true"></div>
           </div>
           <div class="cake-top"></div>
           <div class="cake-middle"></div>
@@ -260,9 +274,47 @@
       </section>
 
       <section class="music-card" id="musicCard">
-        <div class="eyebrow">✧ A SONG JUST FOR YOU ✧</div>
-        <h2>Press Play, <span>Atika</span> 🎧</h2>
-        <p class="music-description">A little melody is already waiting for you here. Press play whenever you like. ♡</p>
+        <div class="eyebrow">✧ Few SONG JUST FOR YOU ✧</div>
+        <h2>Press Play, <span>A</span> 🎧</h2>
+        <p class="music-description">this all for youhhhhhhhhhhhhhhhhh> ♡</p>
+
+        <div class="song-picker" id="songPicker" aria-label="Choose a song">
+          <button class="song-choice active" type="button" data-track="0" aria-pressed="true">
+            <span class="song-choice-icon">💗</span><span class="song-choice-copy"><strong>Meri Banogi Kya</strong><small>Starts at 0:00 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="1" aria-pressed="false">
+            <span class="song-choice-icon">🎀</span><span class="song-choice-copy"><strong>Tera Naam Doon</strong><small>Starts at 1:04 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="2" aria-pressed="false">
+            <span class="song-choice-icon">💗</span><span class="song-choice-copy"><strong>Kalank</strong><small>Starts at 3:45 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="3" aria-pressed="false">
+            <span class="song-choice-icon">🎀</span><span class="song-choice-copy"><strong>Dilruba Dilnasheen</strong><small>Starts at 0:20 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="4" aria-pressed="false">
+            <span class="song-choice-icon">💗</span><span class="song-choice-copy"><strong>I Wanna Be Yours</strong><small>Starts at 0:40 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="5" aria-pressed="false">
+            <span class="song-choice-icon">🎀</span><span class="song-choice-copy"><strong>Alfaaz</strong><small>Starts at 0:44 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="6" aria-pressed="false">
+            <span class="song-choice-icon">💗</span><span class="song-choice-copy"><strong>Tu Chahiye</strong><small>Starts at 0:40 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="7" aria-pressed="false">
+            <span class="song-choice-icon">🎀</span><span class="song-choice-copy"><strong>I Think They Call This Love</strong><small>Starts at 0:00 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="8" aria-pressed="false">
+            <span class="song-choice-icon">💗</span><span class="song-choice-copy"><strong>Zaalima</strong><small>Starts at 1:30 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+          <button class="song-choice" type="button" data-track="9" aria-pressed="false">
+            <span class="song-choice-icon">🎀</span><span class="song-choice-copy"><strong>Haareya</strong><small>Starts at 0:08 · Play to end</small></span><span class="song-choice-check">♡</span>
+          </button>
+        </div>
+        <div class="song-controls">
+          <button type="button" id="prevSong" aria-label="Previous song">♡ Prev</button>
+          <span id="repeatNote">∞ Repeat on</span>
+          <button type="button" id="nextSong" aria-label="Next song">Next ♡</button>
+        </div>
 
         <div class="wave-player" id="wavePlayer">
           <button class="wp-play" id="playBtn" type="button" aria-label="Play song">
@@ -274,9 +326,23 @@
         <div class="wave-times"><span id="timeNow">0:00</span><span id="timeTotal">0:45</span></div>
       </section>
 
-      <section class="slideshow-section" id="slideshowSection">
-        <div class="eyebrow">✧ A LITTLE SLIDESHOW ✧</div>
-        <h2>Our Cute <span>Slideshow</span> 🎞️</h2>
+      
+    <section class="cute-edits-section" id="cuteEditsSection">
+      <div class="eyebrow">✧ YOUR LITTLE VIDEO EDITS ✧</div>
+      <h2>Cute <span>Edits</span> 🎀</h2>
+      <p class="music-description">A few little edits, just for you. ♡</p>
+      <div class="cute-edits-grid">
+        <article class="cute-edit-card"><div class="cute-edit-frame"><video controls playsinline preload="metadata"><source src="assets/videos/video1.mp4" type="video/mp4"></video></div><p>Cute Edit 01 ♡</p></article>
+        <article class="cute-edit-card"><div class="cute-edit-frame"><video controls playsinline preload="metadata"><source src="assets/videos/video2.mp4" type="video/mp4"></video></div><p>Cute Edit 02 ♡</p></article>
+        <article class="cute-edit-card"><div class="cute-edit-frame"><video controls playsinline preload="metadata"><source src="assets/videos/video3.mp4" type="video/mp4"></video></div><p>Cute Edit 03 ♡</p></article>
+        <article class="cute-edit-card"><div class="cute-edit-frame"><video controls playsinline preload="metadata"><source src="assets/videos/video4.mp4" type="video/mp4"></video></div><p>Cute Edit 04 ♡</p></article>
+        <article class="cute-edit-card"><div class="cute-edit-frame"><video controls playsinline preload="metadata"><source src="assets/videos/video5.mp4" type="video/mp4"></video></div><p>Cute Edit 05 ♡</p></article>
+      </div>
+    </section>
+
+    <section class="slideshow-section" id="slideshowSection">
+        <div class="eyebrow">✧ Something for youuu ✧</div>
+        <h2>Cute <span>Slideshow</span> 🎞️</h2>
         <div class="slideshow" id="slideshow" aria-roledescription="carousel" aria-label="Photo slideshow">
           <div class="slides" id="slides"></div>
           <button class="ss-btn ss-prev" id="ssPrev" type="button" aria-label="Previous picture">‹</button>
@@ -288,8 +354,8 @@
       </section>
 
       <section class="gallery-section" id="gallery">
-        <div class="eyebrow">✧ LITTLE MEMORIES ✧</div>
-        <h2>Cute Moments <span>For You</span></h2>
+        <div class="eyebrow">✧ likelyyyyy you ✧</div>
+        <h2>This is <span>For You</span></h2>
         <p class="music-description">Swipe through a few things that made me think of you. Tap a picture to see it bigger. ♡</p>
         <div class="gallery" id="galleryTrack">
           <figure class="polaroid" style="--tilt:-2.5deg"><img src="assets/photos/sky-heart.webp" alt="Two cartoon lovers making a heart with their hands" loading="lazy"><figcaption>Hearts in the sky ♡</figcaption></figure>
@@ -323,7 +389,7 @@
           <li class="tl-item"><span class="tl-dot">✨</span><div class="tl-card"><h3>A hello</h3><p>Where it all began.</p></div></li>
           <li class="tl-item"><span class="tl-dot">💬</span><div class="tl-card"><h3>Little chats</h3><p>Short talks slowly became my favourite ones.</p></div></li>
           <li class="tl-item"><span class="tl-dot">🌷</span><div class="tl-card"><h3>Something special</h3><p>You became someone I'm truly glad to know.</p></div></li>
-          <li class="tl-item"><span class="tl-dot">🎂</span><div class="tl-card"><h3>Today</h3><p>13 December. Your birthday, Atika!</p></div></li>
+          <li class="tl-item"><span class="tl-dot">🎂</span><div class="tl-card"><h3>Today</h3><p>13 December. Your birthdayyyyyyyy, Atikaaaaaaaaaa!</p></div></li>
           <li class="tl-item"><span class="tl-dot">💗</span><div class="tl-card"><h3>Next…</h3><p>Many more lovely memories, I hope.</p></div></li>
         </ol>
       </section>
@@ -357,12 +423,7 @@
         <div class="envelope-grid" id="envelopeGrid"></div>
       </section>
 
-      <section class="coupon-section" id="couponSection">
-        <div class="eyebrow">✧ A LITTLE COUPON BOOK ✧</div>
-        <h2>Coupons <span>For You</span> 🎟️</h2>
-        <p class="music-description">Tap a coupon to redeem it. Then send it to Jimmat. ♡</p>
-        <div class="coupons" id="coupons"></div>
-      </section>
+
 
       <section class="voice-section" id="voiceSection" hidden>
         <div class="eyebrow">✧ A VOICE NOTE ✧</div>
@@ -394,6 +455,16 @@
       </section>
 
 
+      <section class="typewriter-section" id="typewriterSection">
+        <div class="eyebrow">✧ A LITTLE MESSAGE FROM THE HEART ✧</div>
+        <h2>Words Just <span>For You</span> 💗</h2>
+        <div class="typewriter-card">
+          <span class="typewriter-label">Dear Atika,</span>
+          <p id="typewriterText" aria-live="polite"></p><span class="typewriter-caret" aria-hidden="true"></span>
+        </div>
+        <p class="tiny-text">Every word is written with love ♡</p>
+      </section>
+
       <section class="ending">
         <div class="eyebrow">✧ ONE LAST THING ✧</div>
         <h2>Stay Happy,<br><span>Dear Atika.</span></h2>
@@ -401,11 +472,12 @@
           Some people enter our lives unexpectedly
           and make ordinary moments feel special.
         </p>
-        <p class="ending-signature">Forever wishing you happiness — Jimmat ♡</p>
+        <p class="ending-signature">Forever wishing you happiness — Jimm4t ♡</p>
         <div class="ending-actions">
           <button class="main-btn" id="hugBtn" type="button">Send a hug 🤗</button>
           <button class="main-btn alt" id="fireBtn" type="button">Fireworks 🎆</button>
-          <button class="main-btn alt" id="replyBtn" type="button">Reply to Jimmat 💌</button>
+          <button class="main-btn alt" id="replyBtn" type="button">♡ · Developed by Your JIMM4T 💌</button>
+          <button class="main-btn alt" id="finalSurpriseBtn" type="button">One Last Surprise ✨</button>
         </div>
         <img class="ending-sticker" src="assets/stickers/cat-party.webp" alt="A cat in a party hat with heart balloons, a cake and roses">
         <div class="sticker-row" aria-hidden="true">
@@ -420,7 +492,7 @@
     </main>
 
     <footer>
-      Made with ♡ by Jimmat
+      Made with ♡ · <strong>Developed by Your JIMM4T</strong>
       <p>Especially for Atika · 13 December</p>
     </footer>
 
@@ -434,10 +506,18 @@
 
   <canvas id="confetti" aria-hidden="true"></canvas>
 
+  <div class="teddy-wish" id="teddyWish" aria-label="Cute teddy birthday wish">
+    <div class="teddy-speech" id="teddySpeech">Happy Birthdayyyyyyyyyyyyy, Atikaaaaa! You are special. 💗</div>
+    <button class="teddy-button" id="teddyButton" type="button" aria-label="Teddy bear birthday wish">
+      <span class="teddy-bear" aria-hidden="true">🧸</span>
+      <span class="teddy-caption">Tap teddy ♡</span>
+    </button>
+  </div>
+
   <div class="bday-pop" id="bdayPop" hidden role="dialog" aria-modal="true" aria-label="Happy Birthday">
     <div class="bday-card">
       <img src="assets/stickers/cat-party.webp" alt="">
-      <h2>Happy Birthday,<br><span>Atika!</span> 🎂</h2>
+      <h2>Happy Birthdayyyyyyy,<br><span>Atikaaaaa!</span> 🎂</h2>
       <p>Today is all about you. I hope it's full of smiles, sweet surprises and everything you love. ♡</p>
       <button class="main-btn" id="bdayClose" type="button">Let's celebrate ✨</button>
     </div>
@@ -452,6 +532,18 @@
     </div>
   </div>
 
+  <div class="final-surprise" id="finalSurprise" hidden role="dialog" aria-modal="true" aria-labelledby="finalSurpriseTitle">
+    <div class="final-surprise-card">
+      <button class="final-surprise-close" id="finalSurpriseClose" type="button" aria-label="Close">✕</button>
+      <div class="final-surprise-hearts" aria-hidden="true">♡ ✧ ♡</div>
+      <p class="eyebrow">✧ JUST FOR YOU, ATIKA ✧</p>
+      <h2 id="finalSurpriseTitle">You are a <span>Beautiful Part</span> of my world. 💗</h2>
+      <p>Whatever tomorrow brings, I hope life gives you countless reasons to smile. Keep shining, keep dreaming, and never forget how special you are.</p>
+      <p class="final-surprise-sign">With lots of love,<br><strong>Jimm4t ♡</strong></p>
+      <button class="main-btn" id="finalSurpriseDone" type="button">Keep Smiling 💕</button>
+    </div>
+  </div>
+
   <div class="hug-pop" id="hugPop" hidden>
     <img src="assets/stickers/hug-couple.webp" alt="">
     <p>Sending you a big, warm hug 🤗</p>
@@ -463,6 +555,69 @@
 
   <!-- the song is part of the website: 02:50 → end (about 45 seconds) -->
   <audio id="song" src="assets/audio/song.mp3" preload="auto" playsinline></audio>
+
+  <!-- Lock-screen preview: Tera Naam Doon (volume 56%) -->
+  <audio id="lockPreviewAudio" src="assets/audio/tera-naam-doon.mp3" preload="auto" playsinline></audio>
+  <script>
+    (() => {
+      const lockAudio = document.getElementById("lockPreviewAudio");
+      const lockScreen = document.getElementById("lock");
+      if (!lockAudio || !lockScreen) return;
+
+      // Website opening/ PIN screen music: Tera Naam Doon at 56% player volume.
+      const LOCK_START_SECONDS = 64;
+      lockAudio.volume = 0.56;
+      lockAudio.loop = false;
+      let started = false;
+      let stopped = false;
+      let seekApplied = false;
+
+      const applyLockStart = () => {
+        if (seekApplied || stopped || !Number.isFinite(lockAudio.duration)) return;
+        if (lockAudio.duration > LOCK_START_SECONDS) {
+          try { lockAudio.currentTime = LOCK_START_SECONDS; } catch (_) {}
+        }
+        seekApplied = true;
+      };
+
+      lockAudio.addEventListener("loadedmetadata", applyLockStart);
+
+      const startLockPreview = () => {
+        if (started || stopped || lockScreen.classList.contains("unlocked")) return;
+        started = true;
+        applyLockStart();
+        // Call play directly inside the user's first tap/key interaction so
+        // browsers that block page-load autoplay can still start the music.
+        const playAttempt = lockAudio.play();
+        if (playAttempt && typeof playAttempt.catch === "function") {
+          playAttempt.catch(() => { started = false; });
+        }
+      };
+
+      const stopLockPreview = () => {
+        if (stopped) return;
+        stopped = true;
+        lockAudio.pause();
+        try { lockAudio.currentTime = 0; } catch (_) {}
+      };
+
+      // Try immediately on page load; if autoplay is blocked, start on the
+      // first interaction anywhere on the website's opening lock screen.
+      startLockPreview();
+      ["pointerdown", "touchstart", "keydown", "input", "click"].forEach(type => {
+        lockScreen.addEventListener(type, startLockPreview, { once: true, passive: true });
+      });
+
+      // Stop preview before the main script starts Meri Banogi Kya on unlock.
+      const observer = new MutationObserver(() => {
+        if (lockScreen.classList.contains("unlocked")) {
+          stopLockPreview();
+          observer.disconnect();
+        }
+      });
+      observer.observe(lockScreen, { attributes: true, attributeFilter: ["class"] });
+    })();
+  </script>
 
   <script src="script.js"></script>
 </body>
