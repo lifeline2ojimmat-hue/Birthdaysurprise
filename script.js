@@ -5,7 +5,6 @@
 const $ = id => document.getElementById(id);
 /* ---------- THINGS YOU CAN EDIT ---------- */
 const HINT_TEXT = "It's something only Jimmat would know 💗";
-const HINT_TEXT = "It's something your day 💗";
 const SCRATCH_TEXT = "You're one of the loveliest surprises of my year. Happy Birthday, Atika! 💗";
 const WHATSAPP_NUMBER = "";   /* Jimmat's number with country code and no + or spaces, e.g. "919876543210". Leave "" to let her pick the contact. */
 const REPLY_TEXT = "Thank you Jimmat 💗 I loved my birthday surprise!";
